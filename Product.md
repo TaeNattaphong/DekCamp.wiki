@@ -4,3 +4,5 @@
 ![](https://www.mx7.com/i/2cc/6tiwTw.PNG)
 
 # Design pattern
+* Observer 
+* singleton
