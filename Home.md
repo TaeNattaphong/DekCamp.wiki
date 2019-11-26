@@ -2,7 +2,7 @@
 
 # Product
 ## Personas
-![](https://www.mx7.com/i/0e0/EV1QQA.PNG)
+![](https://www.mx7.com/i/0b9/pT6JXO.PNG)
 # Process
 ## User stories
 
