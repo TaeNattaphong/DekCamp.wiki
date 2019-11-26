@@ -1,4 +1,4 @@
-Welcome to the DekCamp wiki!
+![](https://uppic.cc/d/5qPm)Welcome to the DekCamp wiki!
 
 # Product
 ## Personas
