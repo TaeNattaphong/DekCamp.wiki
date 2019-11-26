@@ -1,6 +1,4 @@
 # Personas
 ![](https://www.mx7.com/i/0b9/pT6JXO.PNG)
-![](https://www.mx7.com/i/011/bKrDQ1.PNG)
-`  `
-
+![](https://www.mx7.com/i/103/MKD6R5.PNG)
 ![](https://www.mx7.com/i/2cc/6tiwTw.PNG)
