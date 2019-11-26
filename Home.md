@@ -2,6 +2,7 @@ Welcome to the DekCamp wiki!
 
 # Product
 ## Personas
+![](https://www.dropbox.com/s/0v0fm281akqgk6r/1.PNG?dl=0)
 
 # Process
 ## User stories
