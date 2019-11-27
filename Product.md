@@ -12,4 +12,4 @@ From : [UI Flows Dek Camp](https://www.figma.com/file/qqVzmnl1bGw9PlBiRmxGqY/Dek
 * singleton
 
 # Test
-* Junit test
+* Espresso
