@@ -1,7 +1,7 @@
 ### User Story
 As a registered user,
 I want to edit my profile,
- so that I can update my personal information.
+so that I can update my personal information.
 
 ### Estimated Size
 Medium
