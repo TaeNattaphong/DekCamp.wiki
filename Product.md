@@ -1,6 +1,6 @@
 # Personas
-![](https://www.mx7.com/i/0b9/pT6JXO.PNG)
-![](https://www.mx7.com/i/103/MKD6R5.PNG)
+![](https://www.mx7.com/i/01d/G5n4yL.PNG)
+![](https://www.mx7.com/i/161/vSk10L.png)
 ![](https://www.mx7.com/i/2cc/6tiwTw.PNG)
 
 # UI flows
@@ -12,3 +12,4 @@ From : [UI Flows Dek Camp](https://www.figma.com/file/qqVzmnl1bGw9PlBiRmxGqY/Dek
 * singleton
 
 # Test
+* Junit test
