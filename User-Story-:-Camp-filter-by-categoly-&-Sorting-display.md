@@ -1,13 +1,13 @@
 ### User Story
 As a user,
-I can filter camp type and sorting display list camp that has been posted on the application,
+I can filter camp categoly and sorting display list camp that has been posted on the application,
 In order to be easy to find to meet the needs.
 
 ### Estimated Size
 Large
 
 ### Acceptance Criteria
-Camp type :
+Camp categoly :
  - อาสา
  - อนุรักษ์
  - พัฒนาเยาวชน
