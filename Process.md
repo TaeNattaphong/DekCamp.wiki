@@ -13,4 +13,12 @@
 
 [User Story : Navigation menu](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-Navigation-menu)
 
+[User Story : Register for entry camp](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-Register-for-entry-camp)
+
+[User Story : Show detail camp](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-Show-detail-camp)
+
+[User Story : Camp filter by type & Sorting display](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-Camp-filter-by-type-&-Sorting-display)
+
+
+
 # Burndown charts
