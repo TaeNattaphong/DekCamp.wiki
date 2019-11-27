@@ -1,4 +1,6 @@
 # User stories
+[User Story : Camp filter by categoly & Sorting display](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-Camp-filter-by-categoly-&-Sorting-display)
+
 [User Story : Export JSON file of camp applicants](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-Export-JSON-file-of-camp-applicants)
 
 [User Story : Register](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-Register)
@@ -18,8 +20,6 @@
 [User Story : Register for entry camp](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-Register-for-entry-camp)
 
 [User Story : Show detail camp](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-Show-detail-camp)
-
-[User Story : Camp filter by type & Sorting display](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-Camp-filter-by-type-&-Sorting-display)
 
 [User Story : Hold on poster](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-Hold-on-poster)
 
