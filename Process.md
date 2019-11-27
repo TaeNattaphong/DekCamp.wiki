@@ -7,5 +7,7 @@
 
 [User Story : Camp Ranking & vote](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-Camp-Ranking-&-vote)
 
+[User Story : UI Design](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-UI-Design)
+
 
 # Burndown charts
