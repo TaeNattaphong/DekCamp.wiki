@@ -7,7 +7,7 @@ To know various details before starting to apply for that camp.
 Medium
 
 ### Acceptance Criteria
-Show all the details of the camp exactly
+When I click that camp, It will show all the details of the camp .
 
 - วันที่จัดค่ายตั้งแต่วันที่? ถึง? (ค้างคืน / ไปกลับ)
 
