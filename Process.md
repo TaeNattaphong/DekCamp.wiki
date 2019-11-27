@@ -32,4 +32,4 @@
 [User Story : Edit Profile](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-Edit-Profile)
 
 # Burndown charts
-![Burn Down chart](https://www.mx7.com/i/074/IwyZ9x.PNG)
+![Burn Down chart](https://www.mx7.com/i/2c3/SLRHfT.PNG)
