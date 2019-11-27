@@ -19,6 +19,8 @@
 
 [User Story : Camp filter by type & Sorting display](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-Camp-filter-by-type-&-Sorting-display)
 
+[User Story : Hold on poster](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-Hold-on-poster)
+
 
 
 # Burndown charts
