@@ -9,5 +9,7 @@
 
 [User Story : UI Design](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-UI-Design)
 
+[User Story : Announce camp](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-Announce-camp)
+
 
 # Burndown charts
