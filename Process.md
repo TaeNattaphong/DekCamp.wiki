@@ -11,5 +11,6 @@
 
 [User Story : Announce camp](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-Announce-camp)
 
+[User Story : Navigation menu](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-Navigation-menu)
 
 # Burndown charts
