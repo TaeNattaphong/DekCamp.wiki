@@ -23,4 +23,6 @@
 
 [User Story : 5 newest camps](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-5-newest-camps)
 
+[User Story : Edit Profile](https://github.com/TaeNattaphong/DekCamp/wiki/User-Story-:-Edit-Profile)
+
 # Burndown charts
